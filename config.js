@@ -2,5 +2,5 @@
 // Jika URL Apps Script berubah, cukup ubah baris URL_API di bawah ini.
 const CONFIG = {
   NAMA_APLIKASI: 'Ambatuhadir',
-  URL_API: 'https://script.google.com/macros/s/AKfycbyor4iaQxReGAuO6OqLUxc83JRVQWq7Cg1vUjJaI1LZ_fxKx4VSycF2HWIXDSeNK2Qq/exec'
+  URL_API: 'https://script.google.com/macros/s/AKfycbxJ0xYMKzbeSB5f6FTDtM5Cvb7InsE6DFQqj0jBDZOUoYhv02PDCE_d0xa7nZsK0CYA/exec'
 };
